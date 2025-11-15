@@ -1,0 +1,20 @@
+{
+  "name": "sauce-demo-playwright-test",
+  "version": "1.0.0",
+  "description": "Automated test for SauceDemo login, add to cart, verify, logout",
+  "main": "index.js",
+  "scripts": {
+    
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.1"
+  }
+}
